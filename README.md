@@ -18,13 +18,13 @@
 
 > **I don't just use AI. I engineer with it.**
 
-I am building myself for a world where the strongest engineers aren't the ones who write the most code.
+I am building myself for a world where the strongest engineers aren't simply the ones who write the most code.
 
 They are the ones who can:
 
 **Think → Design → Build → Automate → Validate → Ship**
 
-at an exceptional speed.
+at exceptional speed.
 
 And AI is the multiplier.
 
@@ -32,61 +32,23 @@ And AI is the multiplier.
 
 # 🧠 I DON'T USE AI LIKE A CHATBOT
 
-The traditional workflow:
+I don't simply ask AI for code and copy the answer.
 
-```text
-Problem
-   ↓
-Search Google
-   ↓
-Read 20 tabs
-   ↓
-Write code
-   ↓
-Debug for hours
-   ↓
-Repeat
-```
+I use AI to accelerate:
 
-My workflow:
+* Problem solving
+* Software development
+* Debugging
+* System design
+* Testing
+* Research
+* Documentation
+* Automation
+* Learning
+* Optimization
 
-```text
-                ┌──────────────┐
-                │    PROBLEM   │
-                └──────┬───────┘
-                       ↓
-                ┌──────────────┐
-                │   THINK      │
-                └──────┬───────┘
-                       ↓
-                ┌──────────────┐
-                │   ARCHITECT  │
-                └──────┬───────┘
-                       ↓
-              ┌───────────────────┐
-              │   AI ENGINEERING  │
-              └─────────┬─────────┘
-                        ↓
-              ┌───────────────────┐
-              │ BUILD + ITERATE   │
-              └─────────┬─────────┘
-                        ↓
-              ┌───────────────────┐
-              │ TEST + DEBUG      │
-              └─────────┬─────────┘
-                        ↓
-              ┌───────────────────┐
-              │ VERIFY + OPTIMIZE │
-              └─────────┬─────────┘
-                        ↓
-                    🚀 SHIP
-```
-
-**AI is not the engineer.**
-
-**I am.**
-
-AI is the force multiplier.
+**AI generates possibilities.
+I provide the engineering judgment.**
 
 ---
 
@@ -102,14 +64,7 @@ It's:
 
 That requires:
 
-* 🧠 Problem solving
-* 🏗️ Architecture
-* 💻 Programming
-* 🤖 AI
-* 🔍 Critical thinking
-* 🧪 Testing
-* ⚡ Automation
-* 🚀 Execution
+**Programming + Problem Solving + System Design + AI + Critical Thinking + Execution**
 
 I am intentionally developing all of them.
 
@@ -117,39 +72,31 @@ I am intentionally developing all of them.
 
 # ⚔️ HUMAN INTELLIGENCE × ARTIFICIAL INTELLIGENCE
 
-I don't want to choose between:
+I don't see AI as a replacement for engineering.
 
-```text
-Human
-   OR
-AI
-```
+I see it as an engineering multiplier.
 
-I choose:
+AI provides:
 
-```text
-             HUMAN
-               ×
-              AI
-               ↓
-        ┌──────────────┐
-        │  ENGINEERING │
-        └──────────────┘
-               ↓
-            OUTPUT
-```
-
-AI provides scale.
+* Speed
+* Scale
+* Exploration
+* Automation
+* Assistance
 
 I provide:
 
-**Context + Judgment + Direction + Verification.**
+* Context
+* Architecture
+* Judgment
+* Verification
+* Responsibility
+
+**The combination is the advantage.**
 
 ---
 
 # 🚀 MY AI ENGINEERING STACK
-
-I use AI throughout the development lifecycle.
 
 ### 🧠 THINK
 
@@ -201,19 +148,11 @@ AI helps me generate:
 
 ### 📚 LEARN
 
-Instead of waiting weeks to become comfortable with a technology:
+I combine:
 
-```text
-Documentation
-      +
-AI
-      +
-Experimentation
-      +
-Real Project
-      =
-Rapid Learning
-```
+**Documentation + AI + Experimentation + Real Projects**
+
+to learn new technologies faster.
 
 ---
 
@@ -235,31 +174,25 @@ A clean 100-line solution that solves a real problem is.
 
 # 🤖 AI SHOULD REMOVE REPETITION — NOT THINKING
 
-I want AI to handle the work that machines are good at:
+I want AI to handle work that machines are good at:
 
-```text
-Boilerplate
-Repetition
-Searching
-Formatting
-Documentation
-Test generation
-Code exploration
-Initial implementations
-```
+* Boilerplate
+* Repetition
+* Code exploration
+* Documentation
+* Test generation
+* Initial implementations
+* Research assistance
 
 So I can spend more time on:
 
-```text
-Architecture
-Algorithms
-Product decisions
-System behavior
-Security
-Performance
-Trade-offs
-Innovation
-```
+* Architecture
+* Algorithms
+* Product decisions
+* Security
+* Performance
+* Trade-offs
+* Innovation
 
 ---
 
@@ -267,56 +200,13 @@ Innovation
 
 My rule is simple:
 
-```text
-If I cannot explain it,
-I don't consider it my code.
-```
+> **If I cannot explain it, I don't consider it my code.**
 
 Generated code goes through:
 
 **Understand → Review → Test → Modify → Verify**
 
 Only then does it become part of my system.
-
----
-
-# 🧠 MY AI ENGINEERING LOOP
-
-```text
-        ┌───────────────┐
-        │    IDEA       │
-        └───────┬───────┘
-                ↓
-        ┌───────────────┐
-        │    RESEARCH   │
-        └───────┬───────┘
-                ↓
-        ┌───────────────┐
-        │    DESIGN     │
-        └───────┬───────┘
-                ↓
-        ┌───────────────┐
-        │      AI       │
-        └───────┬───────┘
-                ↓
-        ┌───────────────┐
-        │     BUILD     │
-        └───────┬───────┘
-                ↓
-        ┌───────────────┐
-        │     TEST      │
-        └───────┬───────┘
-                ↓
-        ┌───────────────┐
-        │    IMPROVE    │
-        └───────┬───────┘
-                ↓
-        ┌───────────────┐
-        │     SHIP 🚀   │
-        └───────┬───────┘
-                │
-                └──────────→ REPEAT
-```
 
 ---
 
@@ -328,17 +218,19 @@ Not reckless speed.
 
 **Validated speed.**
 
-The ability to go from:
+The ability to move quickly from:
 
-```text
-Idea → Prototype
-Prototype → Product
-Bug → Root Cause
-Requirement → Implementation
-Problem → Solution
-```
+**Idea → Prototype**
 
-quickly is a serious engineering advantage.
+**Prototype → Product**
+
+**Bug → Root Cause**
+
+**Requirement → Implementation**
+
+**Problem → Solution**
+
+is a serious engineering advantage.
 
 AI helps me compress that cycle.
 
@@ -352,17 +244,15 @@ I don't want my GitHub to be a collection of:
 
 I want it to show:
 
-> **"Problem identified.
+> **Problem identified.
 > System designed.
 > Product built.
 > AI used intelligently.
-> Result shipped."**
+> Result shipped.**
 
-Projects are my proof.
-
+**Projects are my proof.
 Code is my evidence.
-
-Execution is my résumé.
+Execution is my résumé.**
 
 ---
 
@@ -382,7 +272,7 @@ AI can be confidently wrong.
 
 So can humans.
 
-Verification wins.
+**Verification wins.**
 
 ### 04 — AUTOMATE REPETITION
 
@@ -410,23 +300,9 @@ I am building toward:
 
 # **AN AI-NATIVE SOFTWARE ENGINEER**
 
-Someone who can combine:
+Someone who combines:
 
-```text
-        Algorithms
-            +
-       Programming
-            +
-      System Design
-            +
-            AI
-            +
-       Automation
-            +
-      Product Thinking
-            +
-        Execution
-```
+**Algorithms + Programming + System Design + AI + Automation + Product Thinking + Execution**
 
 to turn ideas into working systems.
 
@@ -436,23 +312,21 @@ to turn ideas into working systems.
 
 The future isn't:
 
-```text
-Developer vs AI
-```
+**Developer vs AI**
 
 It's:
 
-```text
-Developer + AI
-        VS
-Developer without AI
-```
+**Developer + AI**
 
-And I intend to be on the first side.
+versus
+
+**Developer without AI**
+
+I intend to be on the first side.
 
 Not because AI makes engineering easy.
 
-Because **AI makes high-quality engineering scalable.**
+Because **AI makes high-quality engineering more scalable.**
 
 ---
 
@@ -466,27 +340,17 @@ I want to be the person who can say:
 
 > **"Give me a problem."**
 
-Then:
+Then I will:
 
-```text
-Understand it.
-      ↓
+**Understand it.
 Break it down.
-      ↓
 Design the solution.
-      ↓
 Use AI intelligently.
-      ↓
 Build it.
-      ↓
 Test it.
-      ↓
 Fix it.
-      ↓
 Optimize it.
-      ↓
-Ship it.
-```
+Ship it.**
 
 ---
 
@@ -535,6 +399,7 @@ And I will measure myself by **what I can build**, not by how much code I can ty
 
 ## 🚀 EXECUTION IS THE DIFFERENCE.
 
-# — Vikas Tiwari
+### — Vikas Tiwari
 
-### AI-Native Software Engineer in Progress
+**AI-Native Software Engineer in Progress**
+

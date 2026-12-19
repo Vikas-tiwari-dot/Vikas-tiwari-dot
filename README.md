@@ -1,18 +1,34 @@
-# 💫 About Me:
-### 👋 Hi, I'm Vikas<br><br>- 🔭 Currently working on many **Project**.<br>- 🌱 Currently learning **Advanced DSA, Machine Learning, and System Design**.<br>- 👯 Looking to collaborate on **AI, Web Development, and Open Source Projects**.<br>- 💬 Ask me about **Python, Flask, C++, DSA, and Full-Stack Development**.<br>- ⚡ Fun fact: I often start projects just to learn a technology and end up building a complete product.
+# 💫 About Me
 
+### 👋 Hi, I'm Vikas Tiwari
 
-## 🌐 Socials:
+- 🔭 Currently working on multiple software and AI projects.
+- 🌱 Learning Advanced DSA, Machine Learning, and System Design.
+- 👯 Looking to collaborate on AI, Web Development, and Open Source Projects.
+- 💬 Ask me about Python, Flask, C++, DSA, and Full-Stack Development.
+- ⚡ Fun fact: I often start projects just to learn a technology and end up building a complete product.
+
+---
+
+# 🌐 Connect With Me
+
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/vikastiwari.20) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/vikas-tiwari-4226a03a4/)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Vikas-tiwari-dot&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=Vikas-tiwari-dot&theme=dark&hide_border=false)<br/>
+
+---
+
+# 📊 GitHub Statistics
+
+![](https://github-readme-stats.shion.dev/api?username=Vikas-tiwari-dot&theme=dark&hide_border=false&include_all_commits=true&count_private=true)
+
+![](https://streak-stats.demolab.com/?user=Vikas-tiwari-dot&theme=dark&hide_border=false)
+
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Vikas-tiwari-dot&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
+
 [![](https://komarev.com/ghpvc/?username=Vikas-tiwari-dot&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+---
 
 # ⚡ AI ENGINEER MANIFESTO
 
@@ -30,29 +46,29 @@ And AI is the multiplier.
 
 ---
 
-# 🧠 I DON'T USE AI LIKE A CHATBOT
+# 🧠 01. I DON'T USE AI LIKE A CHATBOT
 
 I don't simply ask AI for code and copy the answer.
 
 I use AI to accelerate:
 
-* Problem solving
-* Software development
-* Debugging
-* System design
-* Testing
-* Research
-* Documentation
-* Automation
-* Learning
-* Optimization
+- Problem solving
+- Software development
+- Debugging
+- System design
+- Testing
+- Research
+- Documentation
+- Automation
+- Learning
+- Optimization
 
-**AI generates possibilities.
+**AI generates possibilities.  
 I provide the engineering judgment.**
 
 ---
 
-# 🔥 MY CORE BELIEF
+# 🔥 02. MY CORE BELIEF
 
 The competitive advantage is no longer:
 
@@ -70,7 +86,7 @@ I am intentionally developing all of them.
 
 ---
 
-# ⚔️ HUMAN INTELLIGENCE × ARTIFICIAL INTELLIGENCE
+# ⚔️ 03. HUMAN INTELLIGENCE × ARTIFICIAL INTELLIGENCE
 
 I don't see AI as a replacement for engineering.
 
@@ -78,73 +94,73 @@ I see it as an engineering multiplier.
 
 AI provides:
 
-* Speed
-* Scale
-* Exploration
-* Automation
-* Assistance
+- Speed
+- Scale
+- Exploration
+- Automation
+- Assistance
 
 I provide:
 
-* Context
-* Architecture
-* Judgment
-* Verification
-* Responsibility
+- Context
+- Architecture
+- Judgment
+- Verification
+- Responsibility
 
 **The combination is the advantage.**
 
 ---
 
-# 🚀 MY AI ENGINEERING STACK
+# 🚀 04. MY AI ENGINEERING STACK
 
 ### 🧠 THINK
 
-* Problem decomposition
-* Algorithm analysis
-* Requirements analysis
-* Architecture exploration
-* Technical decision making
+- Problem decomposition
+- Algorithm analysis
+- Requirements analysis
+- Architecture exploration
+- Technical decision making
 
 ### 💻 BUILD
 
-* C++
-* Python
-* JavaScript
-* React
-* Node.js
-* APIs
-* Backend systems
-* Automation
-* AI applications
+- C++
+- Python
+- JavaScript
+- React
+- Node.js
+- APIs
+- Backend systems
+- Automation
+- AI applications
 
 ### 🐛 DEBUG
 
 I use AI to investigate:
 
-* Runtime errors
-* Build failures
-* Dependency conflicts
-* Logic bugs
-* Performance bottlenecks
-* API failures
-* Integration problems
+- Runtime errors
+- Build failures
+- Dependency conflicts
+- Logic bugs
+- Performance bottlenecks
+- API failures
+- Integration problems
 
 But I don't blindly accept the answer.
 
-**I reproduce the problem.
-I understand the cause.
+**I reproduce the problem.  
+I understand the cause.  
 I verify the fix.**
 
 ### 🧪 TEST
 
 AI helps me generate:
 
-* Edge cases
-* Test scenarios
-* Failure conditions
-* Regression tests
-* Input validation cases
+- Edge cases
+- Test scenarios
+- Failure conditions
+- Regression tests
+- Input validation cases
 
 ### 📚 LEARN
 
@@ -156,7 +172,7 @@ to learn new technologies faster.
 
 ---
 
-# ⚡ THE 10× DEVELOPER MINDSET
+# ⚡ 05. THE 10× DEVELOPER MINDSET
 
 I don't measure productivity by:
 
@@ -172,31 +188,31 @@ A clean 100-line solution that solves a real problem is.
 
 ---
 
-# 🤖 AI SHOULD REMOVE REPETITION — NOT THINKING
+# 🤖 06. AI SHOULD REMOVE REPETITION — NOT THINKING
 
 I want AI to handle work that machines are good at:
 
-* Boilerplate
-* Repetition
-* Code exploration
-* Documentation
-* Test generation
-* Initial implementations
-* Research assistance
+- Boilerplate
+- Repetition
+- Code exploration
+- Documentation
+- Test generation
+- Initial implementations
+- Research assistance
 
 So I can spend more time on:
 
-* Architecture
-* Algorithms
-* Product decisions
-* Security
-* Performance
-* Trade-offs
-* Innovation
+- Architecture
+- Algorithms
+- Product decisions
+- Security
+- Performance
+- Trade-offs
+- Innovation
 
 ---
 
-# 💀 I DON'T COPY AI CODE
+# 💀 07. I DON'T COPY AI CODE
 
 My rule is simple:
 
@@ -210,7 +226,7 @@ Only then does it become part of my system.
 
 ---
 
-# 🏎️ SPEED IS A TECHNICAL SKILL
+# 🏎️ 08. SPEED IS A TECHNICAL SKILL
 
 In modern software engineering, speed matters.
 
@@ -220,15 +236,11 @@ Not reckless speed.
 
 The ability to move quickly from:
 
-**Idea → Prototype**
-
-**Prototype → Product**
-
-**Bug → Root Cause**
-
-**Requirement → Implementation**
-
-**Problem → Solution**
+- **Idea → Prototype**
+- **Prototype → Product**
+- **Bug → Root Cause**
+- **Requirement → Implementation**
+- **Problem → Solution**
 
 is a serious engineering advantage.
 
@@ -236,7 +248,7 @@ AI helps me compress that cycle.
 
 ---
 
-# 🔥 I WANT TO BUILD WHAT OTHERS ONLY DISCUSS
+# 🔥 09. I WANT TO BUILD WHAT OTHERS ONLY DISCUSS
 
 I don't want my GitHub to be a collection of:
 
@@ -244,19 +256,19 @@ I don't want my GitHub to be a collection of:
 
 I want it to show:
 
-> **Problem identified.
-> System designed.
-> Product built.
-> AI used intelligently.
+> **Problem identified.  
+> System designed.  
+> Product built.  
+> AI used intelligently.  
 > Result shipped.**
 
-**Projects are my proof.
-Code is my evidence.
+**Projects are my proof.  
+Code is my evidence.  
 Execution is my résumé.**
 
 ---
 
-# 🧬 MY ENGINEERING PRINCIPLES
+# 🧬 10. MY ENGINEERING PRINCIPLES
 
 ### 01 — THINK FIRST
 
@@ -290,7 +302,7 @@ A perfect project that never ships has zero users.
 
 ---
 
-# 🏆 WHAT I AM BUILDING TOWARD
+# 🏆 11. WHAT I AM BUILDING TOWARD
 
 I am not trying to become:
 
@@ -308,7 +320,7 @@ to turn ideas into working systems.
 
 ---
 
-# ⚔️ THE NEW COMPETITION
+# ⚔️ 12. THE NEW COMPETITION
 
 The future isn't:
 
@@ -330,7 +342,7 @@ Because **AI makes high-quality engineering more scalable.**
 
 ---
 
-# 🚨 MY STANDARD
+# 🚨 13. MY STANDARD
 
 I don't want to be the person who says:
 
@@ -342,19 +354,19 @@ I want to be the person who can say:
 
 Then I will:
 
-**Understand it.
-Break it down.
-Design the solution.
-Use AI intelligently.
-Build it.
-Test it.
-Fix it.
-Optimize it.
+**Understand it.  
+Break it down.  
+Design the solution.  
+Use AI intelligently.  
+Build it.  
+Test it.  
+Fix it.  
+Optimize it.  
 Ship it.**
 
 ---
 
-# 💡 THE BOTTOM LINE
+# 💡 14. THE BOTTOM LINE
 
 AI doesn't make everyone an engineer.
 
@@ -362,12 +374,12 @@ It makes **good engineering more powerful.**
 
 The advantage comes from knowing:
 
-**what to ask,
-why to ask it,
-when to trust it,
-when to reject it,
-how to verify it,
-and how to turn the result into production-quality software.**
+- What to ask
+- Why to ask it
+- When to trust it
+- When to reject it
+- How to verify it
+- How to turn the result into production-quality software
 
 That's the skill I am building.
 
@@ -403,3 +415,6 @@ And I will measure myself by **what I can build**, not by how much code I can ty
 
 **AI-Native Software Engineer in Progress**
 
+---
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
